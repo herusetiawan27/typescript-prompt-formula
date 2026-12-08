@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Write the One-Shot TypeScript Prompt Formula entry to /output/entry.txt."""
+"""Emit the final One-Shot TypeScript Prompt Formula entry text to /output/entry.txt."""
 import os
 
 ENTRY = (
